@@ -1,0 +1,2 @@
+pykeylogger (hecho por Santi9000)
+Aca en este archivo se guardan las teclas presionadas.
